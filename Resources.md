@@ -10,3 +10,8 @@ This page will be maintained as a record of resources that will be used in order
 
 ## Resources for good software development practises
 * [How to write a damn good readme file](https://medium.com/swlh/writing-a-damn-good-readme-file-8c64cc239574)
+
+## Documentations
+
+### CSS/Bootstrap
+* [Now UI Kit](https://demos.creative-tim.com/now-ui-kit/docs/1.0/getting-started/introduction.html)
